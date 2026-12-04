@@ -2,7 +2,7 @@
 
 | **Name: Prethal sri S| | **Reg. No.: 26000045 | |
 |---|---|---|---|
-| **Date:| | **Batch / Section:26ODJ153** | |
+| **Date:3.12.2026**| | **Batch / Section:26ODJ153** | |
 
 ---
 
@@ -61,14 +61,14 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### A. Line regulation
 
-<img width="872" height="370" alt="Screenshot 2026-11-22 141120" src="https://github.com/user-attachments/assets/92203a06-7263-4a71-bf4c-0e9a98ba66fb" />
+<img width="1290" height="804" alt="WhatsApp Image 2026-12-04 at 8 00 58 PM" src="https://github.com/user-attachments/assets/c4d911e3-cbd0-4fd0-b144-3f84fe5337e6" />
 
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-<img width="817" height="358" alt="Screenshot 2026-11-22 141141" src="https://github.com/user-attachments/assets/187e7ab7-8144-4b35-bdb0-06e88bbdaeb7" />
+<img width="1298" height="764" alt="WhatsApp Image 2026-12-04 at 8 01 19 PM" src="https://github.com/user-attachments/assets/6fc37f45-c9d0-407b-a63f-ec4a1c0b7a39" />
 
 **Figure 2:** Zener voltage regulator – load regulation
 
