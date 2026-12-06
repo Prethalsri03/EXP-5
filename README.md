@@ -125,14 +125,14 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (Vin vs Vo)
 
-<img width="868" height="435" alt="Screenshot 2026-11-22 141655" src="https://github.com/user-attachments/assets/fe80a825-955b-4933-b361-1bdb5a67d5c3" />
+<img width="1080" height="646" alt="WhatsApp Image 2026-12-06 at 4 52 27 PM" src="https://github.com/user-attachments/assets/bed46662-a8f3-4e69-b431-772703f8886a" />
 
 
 **Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
 
-<img width="886" height="417" alt="Screenshot 2026-11-22 141709" src="https://github.com/user-attachments/assets/0ad0d8a6-324b-48bf-9f25-2db08dade0a5" />
+<img width="1080" height="711" alt="WhatsApp Image 2026-12-06 at 4 52 37 PM" src="https://github.com/user-attachments/assets/1b8774ec-ac04-41ba-aea7-48eeb7242f83" />
 
 **Figure 6:** Load regulation characteristics
 
